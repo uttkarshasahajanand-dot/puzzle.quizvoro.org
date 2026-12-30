@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script src="/js/site-config.js"></script>
+<script src="/js/mock-api.js"></script>
+<script src="/js/ads.js"></script>
+
+    <!-- Google tag (gtag.js) -->  
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="">
+    <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+    <style>
+        /* CRITICAL: Fix FOUC (Flash of Unstyled Content) */
+        html { background: #0a0a1a !important; }
+        html.js:not(.app-ready) body { visibility: hidden !important; }
+        html.no-js body, html.app-ready body { visibility: visible !important; }
+
+        /* Ensure specific components stay hidden until styles load */
+        .js:not(.app-ready) #app, .js:not(.app-ready) .sidebarmenu { display: none !important; }
+    </style>
+        
+    
+    
+    
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link rel="dns-prefetch" href="//fonts.bunny.net">
+    <link rel="dns-prefetch" href="//googleads.g.doubleclick.net">
+    <link rel="dns-prefetch" href="//adservice.google.com">
+    <link rel="dns-prefetch" href="//www.googletagmanager.com">
+    <link rel="dns-prefetch" href="//www.google-analytics.com">
+
+    
+    <link href="https://fonts.bunny.net/css?family=montserrat:400,600,700|roboto:400,500&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css?v=1.9">
+
+    
+    <link rel="stylesheet" href="/css/custom.min.css?v=1.1" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/custom.min.css?v=1.1"></noscript>
+    <link rel="stylesheet" href="/vendor/fontawesome-6.4.0/css/all.min.css">
+
+    
+        <title>quizvoro - Play Quizzes &amp; Win Coins | Free Trivia Quizzes</title>
+<meta name="description" content="Play quizzes on Bollywood, nature, health, and more—win coins! quizvoro offers free trivia quizzes with educational content and live competitions.">
+<meta name="keywords" content="quizvoro, quiz, trivia, bollywood quiz, nature quiz, health quiz, free quizzes, trivia questions, quiz app, knowledge test">
+<meta name="author" content="quizvoro Editorial Team">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://quizvoro.org/games/2048">
+
+
+<meta property="og:title" content="quizvoro - Play Quizzes &amp; Win Coins | Free Trivia Quizzes">
+    <meta property="og:description" content="Play quizzes on Bollywood, nature, health, and more—win coins! quizvoro offers free trivia quizzes with educational content and live competitions.">
+    <meta property="og:url" content="https://quizvoro.org/games/2048">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="quizvoro">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:image" content="/landingpage/img/seo.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/webp">
+
+
+<meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@quizvoro">
+    <meta name="twitter:title" content="quizvoro - Play Quizzes &amp; Win Coins | Free Trivia Quizzes">
+    <meta name="twitter:description" content="Play quizzes on Bollywood, nature, health, and more—win coins! quizvoro offers free trivia quizzes with educational content and live competitions.">
+    <meta name="twitter:image" content="/landingpage/img/seo.webp">
+
+
+<meta name="keywords" content="quizvoro, quiz, trivia, bollywood quiz, nature quiz, health quiz, free quizzes, trivia questions, quiz app, knowledge test">
+    <meta name="author" content="quizvoro Editorial Team">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="language" content="English">
+    <meta name="geo.region" content="IN">
+    <meta name="geo.country" content="India">
+    <meta name="geo.placename" content="India">
+    <meta name="distribution" content="global">
+    <meta name="rating" content="general">
+
+
+<link rel="dns-prefetch" href="//fonts.bunny.net">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+
+
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-XSS-Protection" content="1; mode=block">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+
+
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#8b5cf6">
+<meta name="msapplication-TileColor" content="#8b5cf6">
+<meta name="apple-mobile-web-app-title" content="quizvoro">
+<meta name="application-name" content="quizvoro">
+
+
+<meta name="revisit-after" content="7 days">
+<meta name="expires" content="never">
+<meta name="coverage" content="Worldwide">
+<meta name="target" content="all">
+<meta name="audience" content="all">
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+
+        <link rel="canonical" href="https://quizvoro.org/games/2048">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" width="96" height="96" />
+<link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg" width="96" height="96" />
+<link rel="shortcut icon" href="/img/favicon/favicon.ico" width="32" height="32" />
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" width="180" height="180" />
+
+    <style>
+    @font-face{font-family:'Alletha';src:url('/fonts/Alletha-Regular.woff2') format('woff2'),url('/fonts/Alletha-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:optional;}
+    @media(min-width:768px){.desktop-right-panel{background-image:url('/img/monetization.webp?v=1.0');}}
+    </style>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "quizvoro",
+            "alternateName": "quizvoro Quiz Platform",
+            "url": "https://quizvoro.org",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "/img/image.png",
+                "width": 512,
+                "height": 512
+            },
+            "description": "India's leading quiz and trivia platform offering free educational quizzes, brain games, and live competitions with real coin rewards.",
+            "foundingDate": "2024",
+            "founders": [
+                {
+                    "@type": "Person",
+                    "name": "quizvoro Team"
+                }
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+91-XXXXXXXXXX",
+                "contactType": "customer service",
+                "availableLanguage": [
+                    "English",
+                    "Hindi"
+                ],
+                "contactOption": "TollFree"
+            },
+            "sameAs": [
+                "#",
+                "#",
+                "#",
+                "#"
+            ],
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "IN",
+                "addressRegion": "India"
+            },
+            "knowsAbout": [
+                "Educational Quizzes",
+                "Trivia Games",
+                "Knowledge Testing",
+                "Online Learning",
+                "Brain Training",
+                "Competition Gaming"
+            ]
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "quizvoro",
+            "alternateName": "quizvoro Quiz Platform",
+            "url": "https://quizvoro.org",
+            "description": "Play free trivia quizzes and win coins on quizvoro. Test your knowledge on Bollywood, nature, health, sports, and more.",
+            "publisher": {
+                "@type": "Organization",
+                "name": "quizvoro"
+            },
+            "potentialAction": [
+                {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "https://quizvoro.org/search?q={search_term_string}"
+                    },
+                    "query-input": "required name=search_term_string"
+                }
+            ],
+            "inLanguage": [
+                "en-IN",
+                "hi-IN"
+            ],
+            "copyrightHolder": {
+                "@type": "Organization",
+                "name": "quizvoro"
+            }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://quizvoro.org"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Games 2048",
+                    "item": "/games/2048"
+                }
+            ]
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "quizvoro - Free Quiz Platform",
+            "description": "Play free trivia quizzes and win coins on quizvoro. Test your knowledge on Bollywood, nature, health, sports, and more.",
+            "url": "/games/2048",
+            "isPartOf": {
+                "@type": "WebSite",
+                "@id": "https://quizvoro.org#website"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "@id": "https://quizvoro.org#organization"
+            },
+            "datePublished": "2026-12-25T06:06:00.909068Z",
+            "dateModified": "2026-12-25T06:06:00.909204Z",
+            "inLanguage": "en-IN",
+            "potentialAction": [
+                {
+                    "@type": "ReadAction",
+                    "target": [
+                        "/games/2048"
+                    ]
+                }
+            ],
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "@id": "/games/2048#breadcrumb"
+            }
+        }
+    ]
+}</script>
+    <style>
+/* Difficulty Badge - Matching games index style */
+.difficulty-badge {
+    padding: 0.5rem 1.1rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    display: inline-block;
+    color: white;
+    border: 1.5px solid rgba(0, 0, 0, 0.15);
+    position: relative;
+    transition: all 0.3s ease;
+    letter-spacing: 0.3px;
+}
+
+.difficulty-badge:hover {
+    transform: translateY(-1px);
+    border-color: rgba(0, 0, 0, 0.25);
+}
+
+.difficulty-easy {
+    background: linear-gradient(135deg, #00d4aa 0%, #00e5c4 100%);
+    box-shadow: 0 4px 12px rgba(0, 212, 170, 0.5), 0 2px 4px rgba(0, 212, 170, 0.3);
+    filter: drop-shadow(0 0 8px rgba(0, 212, 170, 0.4));
+}
+
+.difficulty-medium {
+    background: linear-gradient(135deg, #ff6b35 0%, #ffc400 100%);
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.5), 0 2px 4px rgba(255, 196, 0, 0.3);
+    filter: drop-shadow(0 0 8px rgba(255, 107, 53, 0.4));
+}
+
+.difficulty-hard {
+    background: linear-gradient(135deg, #e91e63 0%, #9c27b0 100%);
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.5), 0 2px 4px rgba(156, 39, 176, 0.3);
+    filter: drop-shadow(0 0 8px rgba(233, 30, 99, 0.4));
+}
+
+/* Colorful 2048 Icon */
+.game-title-icon {
+    font-size: 1.5em;
+    display: inline-block;
+    position: relative;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #f97316 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 2px 4px rgba(251, 191, 36, 0.6)) 
+            drop-shadow(0 4px 8px rgba(249, 115, 22, 0.4));
+    animation: iconPulse 2s ease-in-out infinite;
+}
+
+@keyframes iconPulse {
+    0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 2px 4px rgba(251, 191, 36, 0.6)) 
+                drop-shadow(0 4px 8px rgba(249, 115, 22, 0.4));
+    }
+    50% {
+        transform: scale(1.1);
+        filter: drop-shadow(0 4px 8px rgba(251, 191, 36, 0.8)) 
+                drop-shadow(0 6px 12px rgba(249, 115, 22, 0.6));
+    }
+}
+
+/* Game Stats Card - Colorful */
+.game-stats-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-item {
+    flex: 1;
+    padding: 0.75rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    margin: 0 0.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.stat-score {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+}
+
+.stat-best {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);
+}
+
+.stat-moves {
+    background: linear-gradient(135deg, #ec4899 0%, #f97316 100%);
+    box-shadow: 0 2px 8px rgba(236, 72, 153, 0.4);
+}
+
+.stat-label {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+    color: white !important;
+    font-weight: 800;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    font-size: 1.5rem;
+}
+
+.game-instructions {
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: inline-block;
+}
+
+/* 2048 Game Board */
+.game-2048-board {
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+    background: rgba(187, 173, 160, 0.3);
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    aspect-ratio: 1;
+    position: relative;
+}
+
+.game-2048-board[data-grid-size="4"] {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.game-2048-board[data-grid-size="5"] {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.game-2048-board[data-grid-size="6"] {
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.game-2048-cell {
+    aspect-ratio: 1;
+    background: rgba(238, 228, 218, 0.35);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    color: #776e65;
+    position: relative;
+    transition: all 0.15s ease;
+}
+
+.game-2048-cell.has-tile {
+    background: #eee4da;
+    color: #776e65;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    animation: tileAppear 0.2s ease;
+}
+
+@keyframes tileAppear {
+    0% {
+        transform: scale(0);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Tile number colors */
+.game-2048-cell.tile-2 { background: #eee4da; color: #776e65; }
+.game-2048-cell.tile-4 { background: #ede0c8; color: #776e65; }
+.game-2048-cell.tile-8 { background: #f2b179; color: #f9f6f2; }
+.game-2048-cell.tile-16 { background: #f59563; color: #f9f6f2; }
+.game-2048-cell.tile-32 { background: #f67c5f; color: #f9f6f2; }
+.game-2048-cell.tile-64 { background: #f65e3b; color: #f9f6f2; }
+.game-2048-cell.tile-128 { background: #edcf72; color: #f9f6f2; font-size: clamp(1rem, 3.5vw, 1.6rem); }
+.game-2048-cell.tile-256 { background: #edcc61; color: #f9f6f2; font-size: clamp(1rem, 3.5vw, 1.6rem); }
+.game-2048-cell.tile-512 { background: #edc850; color: #f9f6f2; font-size: clamp(1rem, 3.5vw, 1.6rem); }
+.game-2048-cell.tile-1024 { background: #edc53f; color: #f9f6f2; font-size: clamp(0.9rem, 3vw, 1.4rem); }
+.game-2048-cell.tile-2048 { background: #edc22e; color: #f9f6f2; font-size: clamp(0.9rem, 3vw, 1.4rem); box-shadow: 0 0 20px rgba(237, 194, 46, 0.6); }
+.game-2048-cell.tile-super { background: #3c3a32; color: #f9f6f2; font-size: clamp(0.8rem, 2.5vw, 1.2rem); }
+
+@media (max-width: 576px) {
+    .game-2048-board {
+        max-width: 100%;
+        gap: 6px;
+        padding: 8px;
+    }
+}
+
+/* Difficulty Selector Card - Colorful */
+.difficulty-selector-card {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%) !important;
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 16px rgba(139, 92, 246, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.difficulty-label {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Difficulty button fixes */
+.difficulty-btn {
+    font-weight: 700 !important;
+    padding: 0.65rem 1rem !important;
+    border-radius: 0 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 44px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.difficulty-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-btn.active {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transform: scale(1.02);
+}
+
+.difficulty-btn span {
+    display: block;
+    font-weight: 700;
+    color: inherit !important;
+    font-size: 0.9rem;
+}
+
+.difficulty-btn:first-child {
+    border-top-left-radius: 20px !important;
+    border-bottom-left-radius: 20px !important;
+    border-right: none !important;
+}
+
+.difficulty-btn:last-child {
+    border-top-right-radius: 20px !important;
+    border-bottom-right-radius: 20px !important;
+    border-left: none !important;
+}
+
+.difficulty-btn:not(:first-child):not(:last-child) {
+    border-left: none !important;
+    border-right: none !important;
+}
+
+.difficulty-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.difficulty-btn.active {
+    font-weight: 700 !important;
+}
+
+/* Completely hide backdrop */
+.modal-backdrop {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+body.modal-open {
+    overflow: visible !important;
+    padding-right: 0 !important;
+}
+</style>
+</head>
+<body class="fouc-fix">
+    
+    
+
+    
+    
+    <div class="app-wrapper-container" id="app">
+        <div class="sidebarmenu">
+            <div class="sidebar-header">
+                <button type="button" class="sidebar-close" id="closeSidebar" aria-label="Close sidebar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+                <div class="sidebar-header-content">
+                    <div class="sidebar-avatar">
+                        <img src="/img/avtar.avif" alt="Avatar" class="sidebar-avatar-img" width="48" height="48" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user\'></i>';">
+                    </div>
+                    <div class="sidebar-header-info">
+                        <h5 class="sidebar-user-name"> Guest User </h5>
+                                                <div class="sidebar-coin-balance">
+                            <img src="/img/coin-stack.png" 
+     alt="Coins" 
+     class="coin-stack-icon me-1"
+     width="24" height="24"
+     style="width: 0.85rem; height: 0.85rem; display: inline-block; vertical-align: middle; object-fit: contain;"
+     loading="lazy"
+     onerror="this.style.display='none'; this.nextElementSibling && (this.nextElementSibling.style.display='inline');">
+<i class="fas fa-coins text-warning me-1" style="font-size: 0.85rem; display: none;" aria-hidden="true"></i>
+
+                            <span class="sidebar-coin-amount">0</span>
+                        </div>
+                                                    <a href="/signup" class="sidebar-join-text">Join quizvoro</a>
+                                            </div>
+                </div>
+            </div>
+
+            <div class="sidebar-nav">
+                <a class="sidebar-nav-item " href="/home">
+                    <i class="fas fa-home"></i><span>Home</span>
+                </a>
+                <a class="sidebar-nav-item active" href="/games">
+                    <i class="fas fa-gamepad"></i><span>Games</span>
+                </a>
+                <a class="sidebar-nav-item " href="/blog">
+                    <i class="fas fa-blog"></i><span>Blog</span>
+                </a>
+                <a class="sidebar-nav-item " href="/about-us">
+                    <i class="fas fa-info-circle"></i><span>About Us</span>
+                </a>
+                <a class="sidebar-nav-item " href="/faq">
+                    <i class="fas fa-question-circle"></i><span>FAQ</span>
+                </a>
+                <a class="sidebar-nav-item " href="/quiz-rules">
+                    <i class="fas fa-clipboard-list"></i><span>Quiz Rules</span>
+                </a>
+                <a class="sidebar-nav-item " href="/contact">
+                    <i class="fas fa-envelope"></i><span>Contact us</span>
+                </a>
+                <a class="sidebar-nav-item " href="/partner">
+                    <i class="fas fa-handshake"></i><span>Partner us</span>
+                </a>
+                <a class="sidebar-nav-item " href="/privacy-policy">
+                    <i class="fas fa-shield-alt"></i><span>Privacy Policy</span>
+                </a>
+                <a class="sidebar-nav-item " href="/terms-conditions">
+                    <i class="fas fa-file-contract"></i><span>Terms of Use</span>
+                </a>
+                <a class="sidebar-nav-item " href="/cookie-policy">
+                    <i class="fas fa-cookie-bite"></i><span>Cookie Policy</span>
+                </a>
+                            </div>
+        </div>
+
+                        <header>
+            <div class="container">
+                <div class="row align-items-center">
+                                        
+                    <div class="quizhead">
+                        <a href="/games"><i class="fas fa-arrow-left"></i></a> Games
+                    </div>
+                                    </div>
+            </div>
+        </header>
+        
+        <section class="dashboard-page">
+            <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"2048","description":"Play 2048 puzzle game on quizvoro. Swipe to combine numbers and reach 2048! Test your strategy and earn coins.","url":"/games/2048","gamePlatform":"Web Browser","applicationCategory":"GameApplication","genre":"Puzzle","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"quizvoro","url":"https://quizvoro.org"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","ratingCount":"100"}}
+</script>
+<div class="container">
+    <!-- Game Header -->
+    <div class="row my-2">
+        <div class="col-12">
+            <div class="d-flex justify-content-center align-items-center mb-3">
+                <div class="d-flex gap-3 align-items-center">
+                    <span class="difficulty-badge difficulty-easy">
+                        Easy
+                    </span>
+                    <span class="text-white" style="font-size: 0.95rem; font-weight: 600;">
+                        <img src="/img/coin-stack.png" 
+     alt="Coins" 
+     class="coin-stack-icon "
+     width="24" height="24"
+     style="width: 1.1rem; height: 1.1rem; display: inline-block; vertical-align: middle; object-fit: contain;"
+     loading="lazy"
+     onerror="this.style.display='none'; this.nextElementSibling && (this.nextElementSibling.style.display='inline');">
+<i class="fas fa-coins text-warning me-1" style="font-size: 1.1rem; display: none;" aria-hidden="true"></i>
+
+ 10 coins
+                    </span>
+                </div>
+            </div>
+            <h2 class="text-white text-center mb-2">
+                <i class="fas fa-th me-2 game-title-icon"></i>2048
+            </h2>
+        </div>
+    </div>
+    
+    <!-- Ad Placement: Banner -->
+
+    <!-- Game Stats -->
+    <div class="row mb-3">
+        <div class="col-12">
+            <div class="quiz-card game-stats-card">
+                <div class="d-flex justify-content-around align-items-center text-center">
+                    <div class="stat-item stat-score">
+                        <div class="small stat-label">Score</div>
+                        <div class="h5 mb-0 stat-value" id="score">0</div>
+                    </div>
+                    <div class="stat-item stat-best">
+                        <div class="small stat-label">Best</div>
+                        <div class="h5 mb-0 stat-value" id="best-score">0</div>
+                    </div>
+                    <div class="stat-item stat-moves">
+                        <div class="small stat-label">Moves</div>
+                        <div class="h5 mb-0 stat-value" id="moves">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Instructions -->
+    <div class="row mb-3">
+        <div class="col-12 text-center">
+            <div class="game-instructions text-white">
+                <small>Use arrow keys or swipe to move tiles. Combine numbers to reach 2048!</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Board -->
+    <div class="row mb-3">
+        <div class="col-12 d-flex justify-content-center">
+            <div id="game-board" class="game-2048-board" data-grid-size="4">
+                <!-- Cells will be generated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Controls -->
+    <div class="row mb-3">
+        <div class="col-12 text-center">
+            <button id="reset-btn" class="btn btn-primary btn-lg">
+                <i class="fas fa-redo me-2"></i>New Game
+            </button>
+        </div>
+    </div>
+
+    <!-- Difficulty Selector -->
+    <div class="row mb-3">
+        <div class="col-12">
+            <div class="quiz-card text-center difficulty-selector-card">
+                <div class="mb-3">
+                    <small class="difficulty-label">Change Difficulty:</small>
+                </div>
+                <div class="btn-group w-100" role="group" style="display: flex; gap: 0;">
+                    <a href="/games/2048?difficulty=easy" 
+                       class="btn btn-sm difficulty-btn active"
+                       style="flex: 1; background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important; color: white !important; border: 1px solid rgba(255, 255, 255, 0.3) !important;">
+                        <span style="color: inherit !important;">Easy</span>
+                    </a>
+                    <a href="/games/2048?difficulty=medium" 
+                       class="btn btn-sm difficulty-btn "
+                       style="flex: 1; background: rgba(255, 255, 255, 0.1) !important; color: rgba(255, 255, 255, 0.7) !important; border: 1px solid rgba(255, 255, 255, 0.2) !important;">
+                        <span style="color: inherit !important;">Medium</span>
+                    </a>
+                    <a href="/games/2048?difficulty=hard" 
+                       class="btn btn-sm difficulty-btn "
+                       style="flex: 1; background: rgba(255, 255, 255, 0.1) !important; color: rgba(255, 255, 255, 0.7) !important; border: 1px solid rgba(255, 255, 255, 0.2) !important;">
+                        <span style="color: inherit !important;">Hard</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Game Complete Modal -->
+<div class="modal fade" id="gameCompleteModal" tabindex="-1" data-bs-backdrop="false" data-bs-keyboard="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="background: #1a0b2e; border: 1px solid rgba(102, 126, 234, 0.3); position: relative; z-index: 9999;">
+            <div class="modal-header border-0 pb-0" style="position: relative; z-index: 10000;">
+                <button type="button" class="btn-close btn-close-white" onclick="closeGameModal()" aria-label="Close" style="position: relative; z-index: 10001;"></button>
+            </div>
+            <div class="modal-body text-center text-white p-4" style="position: relative; z-index: 10000;">
+                <div class="mb-3">
+                    <i class="fas fa-trophy fa-3x text-warning" id="modal-icon"></i>
+                </div>
+                <h4 class="mb-3" id="modal-title">Congratulations!</h4>
+                <p class="mb-2" id="modal-message">You reached 2048!</p>
+                <div class="mb-3">
+                    <div class="text-white-50 small">Score: <span id="final-score" class="text-white"></span></div>
+                    <div class="text-white-50 small">Moves: <span id="final-moves" class="text-white"></span></div>
+                    <div class="text-warning h5 mt-2" id="coins-display" style="display: none;">
+                        <img src="/img/coin-stack.png" 
+     alt="Coins" 
+     class="coin-stack-icon "
+     width="24" height="24"
+     style="width: 1rem; height: 1rem; display: inline-block; vertical-align: middle; object-fit: contain;"
+     loading="lazy"
+     onerror="this.style.display='none'; this.nextElementSibling && (this.nextElementSibling.style.display='inline');">
+<i class="fas fa-coins text-warning me-1" style="font-size: 1rem; display: none;" aria-hidden="true"></i>
+
+ <span id="coins-earned"></span> Coins Earned!
+                    </div>
+                </div>
+                <div class="d-flex gap-2 justify-content-center flex-wrap">
+                    <button type="button" class="btn btn-primary" id="playAgainBtn" style="min-width: 120px; position: relative; z-index: 10001; pointer-events: auto !important;">
+                        <i class="fas fa-redo me-1"></i>Play Again
+                    </button>
+                    <a href="/games" class="btn btn-secondary" style="min-width: 120px; position: relative; z-index: 10001; pointer-events: auto !important;">
+                        <i class="fas fa-home me-1"></i>Back to Games
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        <div class="bfg-ad" style="width:100%;margin:12px auto;text-align:center">
+<!-- bfg_content -->
+<div data-gam-unit="bfg_content" style="display:block;min-height:50px"></div>
+<div style="letter-spacing:3px;color:rgba(100,116,139,.6);font:400 9px Arial,sans-serif">ADVERTISEMENT</div>
+</div>
+</section>
+    </div>
+
+    <div class="desktop-right-panel" aria-hidden="true">
+        <p class="desktop-right-panel-tagline"></p>
+    </div>
+
+    <!-- Scripts: bootstrap first, perf-core for lazy ads -->
+    <script src="/js/bootstrap.bundle.min.js" defer></script>
+
+    
+        
+    
+    
+    
+    
+
+    
+    <script>
+        // Sidebar toggle
+        const openSidebarBtn = document.getElementById('openSidebar');
+        const headerMenuIcon = document.querySelector('.header-menu-icon');
+
+        (openSidebarBtn || headerMenuIcon)?.addEventListener('click', function() {
+            document.querySelector('.sidebarmenu').classList.add('open');
+            document.querySelector('.app-wrapper-container').classList.add('container-shadow');
+        });
+
+        document.getElementById('closeSidebar')?.addEventListener('click', function() {
+            document.querySelector('.sidebarmenu').classList.remove('open');
+            document.querySelector('.app-wrapper-container').classList.remove('container-shadow');
+        });
+
+        document.body.addEventListener('click', function(e) {
+            const sidebar = document.querySelector('.sidebarmenu');
+            const menuIcon = document.querySelector('.header-menu-icon');
+            if (!sidebar.contains(e.target) && !menuIcon?.contains(e.target)) {
+                sidebar.classList.remove('open');
+                document.querySelector('.app-wrapper-container').classList.remove('container-shadow');
+            }
+        });
+
+        // Ad Overlay Constraint
+        function isAdAnchorNode(div) {
+            if (!div || div.tagName !== 'DIV') return false;
+
+            const id = (div.id || '').toLowerCase();
+            const className = typeof div.className === 'string' ? div.className.toLowerCase() : '';
+            const hasAnchorStatus = div.hasAttribute('data-anchor-status') || div.hasAttribute('data-google-query-id');
+            const hasGoogleIframe = !!div.querySelector('iframe[id*="google"], iframe[src*="googlesyndication"], iframe[src*="doubleclick"]');
+
+            return (
+                hasAnchorStatus ||
+                hasGoogleIframe ||
+                id.includes('google_ads_iframe') ||
+                id.includes('_anchor') ||
+                id.includes('googlesyndication') ||
+                className.includes('google')
+            );
+        }
+
+        function constrainAdOverlays() {
+            const bodyDivs = Array.from(document.body.children).filter(el => el.tagName === 'DIV');
+            let hasActiveOverlay = false;
+            bodyDivs.forEach(div => {
+                if (isAdAnchorNode(div)) return;
+
+                const style = window.getComputedStyle(div);
+                if (style.display === 'none' || style.visibility === 'hidden') return;
+                const rect = div.getBoundingClientRect();
+                if (rect.width < 10 || rect.height < 10) return;
+                const zIndex = parseInt(style.zIndex) || 0;
+                const hasAdKeywords = (div.id && (div.id.includes('google') || div.id.includes('ads'))) ||
+                                      (typeof div.className === 'string' && (div.className.includes('google') || div.className.includes('ads')));
+                if ((style.position === 'fixed' || style.position === 'absolute') && (zIndex > 1000 || hasAdKeywords)) {
+                    if (div.classList.contains('app-wrapper-container') || div.classList.contains('sidebarmenu')) return;
+                    hasActiveOverlay = true;
+                    div.style.setProperty('max-width', '428px', 'important');
+                    div.style.setProperty('left', '50%', 'important');
+                    div.style.setProperty('transform', 'translateX(-50%)', 'important');
+                }
+            });
+            if (hasActiveOverlay) document.body.classList.add('ad-overlay-active');
+            else document.body.classList.remove('ad-overlay-active');
+        }
+
+        const overlayObserver = new MutationObserver(constrainAdOverlays);
+        overlayObserver.observe(document.body, { childList: true });
+        window.addEventListener('load', constrainAdOverlays);
+    </script>
+
+    <script>
+        window.REWARD_AD_CONFIG = {
+            intentUrl: "\/reward-ads\/intents",
+            awardUrl: "\/award-coins"        };
+    </script>
+    <script src="/js/reward-ad-handler.min.js?v=3.0" defer></script>
+    <script>
+        (function() {
+            function initRewardAdHandler() {
+                if (typeof rewardAdHandler === 'undefined') { setTimeout(initRewardAdHandler, 50); return; }
+                const earnBtn = document.getElementById('earnFreeCoinsBtn');
+                if (!earnBtn) return;
+                earnBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+
+                    const btn = this;
+                    const originalHtml = btn.innerHTML;
+
+                    rewardAdHandler({
+                        button: btn,
+                        adName: 'earn-free-coins-home',
+                        source: 'Earn Free Coins - Home Page Ad Reward',
+                        onComplete: () => {
+                            btn.innerHTML = originalHtml;
+                            btn.disabled = false;
+                        },
+                        onError: () => {
+                            btn.innerHTML = originalHtml;
+                            btn.disabled = false;
+                        }
+                    });
+                });
+            }
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initRewardAdHandler);
+            else initRewardAdHandler();
+        })();
+    </script>
+
+    <script>
+        // Image Lazy Loading & Prefetching
+        (function() {
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
+                            observer.unobserve(img);
+                        }
+                    });
+                });
+                document.querySelectorAll('img[data-src]').forEach(img => imageObserver.observe(img));
+            }
+
+            var prefetched = {};
+            document.body.addEventListener('mouseover', function(e) {
+                var a = e.target && e.target.closest('a[href^="/"]');
+                if (!a || !a.href || prefetched[a.href]) return;
+                prefetched[a.href] = true;
+                var link = document.createElement('link');
+                link.rel = 'prefetch';
+                link.href = a.href;
+                document.head.appendChild(link);
+            }, true);
+        })();
+    </script>
+
+    
+
+    
+    
+    <script>window.GAME_REWARD_ADS_ENABLED = true;</script>
+<script src="/js/h5-games-ads.min.js?v=3.0" defer></script>
+<script>
+const gameConfig = {
+    difficulty: 'easy',
+    gridSize: 4,
+    coinsReward: 10,
+    gameType: '2048',
+    startUrl: '/games/start',
+    completeUrl: '/games/complete',
+    csrfToken: ''
+};
+
+let gameSessionId = null;
+let gameStartedFromServer = false;
+
+let grid = [];
+let score = 0;
+let bestScore = parseInt(localStorage.getItem('2048_best_' + gameConfig.difficulty) || '0');
+let moves = 0;
+let gameWon = false;
+let gameOver = false;
+
+function saveGameState() {
+    const gameState = {
+        difficulty: gameConfig.difficulty,
+        grid: grid,
+        score: score,
+        moves: moves,
+        gameWon: gameWon,
+        gameOver: gameOver
+    };
+    localStorage.setItem('2048_' + gameConfig.difficulty, JSON.stringify(gameState));
+}
+
+function loadGameState() {
+    const saved = localStorage.getItem('2048_' + gameConfig.difficulty);
+    if (!saved) return null;
+    
+    try {
+        return JSON.parse(saved);
+    } catch (e) {
+        return null;
+    }
+}
+
+function initGame() {
+    const boardEl = document.getElementById('game-board');
+    if (!boardEl) return;
+    
+    boardEl.innerHTML = '';
+    
+    // Try to load saved game state
+    const savedState = loadGameState();
+    
+    if (savedState && savedState.grid && !savedState.gameOver) {
+        // Restore from saved state
+        grid = savedState.grid;
+        score = savedState.score || 0;
+        moves = savedState.moves || 0;
+        gameWon = savedState.gameWon || false;
+        gameOver = savedState.gameOver || false;
+    } else {
+        // Create new game
+        grid = Array(gameConfig.gridSize).fill(null).map(() => Array(gameConfig.gridSize).fill(0));
+        score = 0;
+        moves = 0;
+        gameWon = false;
+        gameOver = false;
+        
+        // Add two initial tiles
+        addRandomTile();
+        addRandomTile();
+    }
+    
+    // Create cells
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        for (let c = 0; c < gameConfig.gridSize; c++) {
+            const cell = document.createElement('div');
+            cell.className = 'game-2048-cell';
+            cell.dataset.row = r;
+            cell.dataset.col = c;
+            boardEl.appendChild(cell);
+        }
+    }
+    
+    updateDisplay();
+    updateStats();
+}
+
+function addRandomTile() {
+    const emptyCells = [];
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        for (let c = 0; c < gameConfig.gridSize; c++) {
+            if (grid[r][c] === 0) {
+                emptyCells.push({r, c});
+            }
+        }
+    }
+    
+    if (emptyCells.length === 0) return false;
+    
+    const randomCell = emptyCells[Math.floor(Math.random() * emptyCells.length)];
+    grid[randomCell.r][randomCell.c] = Math.random() < 0.9 ? 2 : 4;
+    return true;
+}
+
+function updateDisplay() {
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        for (let c = 0; c < gameConfig.gridSize; c++) {
+            const cell = document.querySelector(`[data-row="${r}"][data-col="${c}"]`);
+            if (!cell) continue;
+            
+            const value = grid[r][c];
+            cell.textContent = value > 0 ? value : '';
+            cell.className = 'game-2048-cell';
+            
+            if (value > 0) {
+                cell.classList.add('has-tile');
+                if (value <= 2048) {
+                    cell.classList.add(`tile-${value}`);
+                } else {
+                    cell.classList.add('tile-super');
+                }
+            }
+        }
+    }
+}
+
+function updateStats() {
+    document.getElementById('score').textContent = score.toLocaleString();
+    document.getElementById('best-score').textContent = bestScore.toLocaleString();
+    document.getElementById('moves').textContent = moves;
+}
+
+function move(direction) {
+    if (gameOver) return false;
+    
+    // Start game on server if not already started (on first move)
+    if (!gameStartedFromServer && moves === 0) {
+        startGameOnServer(() => {
+            performMove(direction);
+        });
+        return false;
+    }
+    
+    performMove(direction);
+}
+
+function performMove(direction) {
+    if (gameOver) return false;
+    
+    const oldGrid = grid.map(row => [...row]);
+    let moved = false;
+    
+    if (direction === 'up') {
+        moved = moveUp();
+    } else if (direction === 'down') {
+        moved = moveDown();
+    } else if (direction === 'left') {
+        moved = moveLeft();
+    } else if (direction === 'right') {
+        moved = moveRight();
+    }
+    
+    if (moved) {
+        addRandomTile();
+        moves++;
+        updateDisplay();
+        updateStats();
+        saveGameState();
+        
+        // Check for win
+        if (!gameWon && hasReached2048()) {
+            gameWon = true;
+            saveGameState();
+            // Show win modal immediately
+            setTimeout(() => {
+                showWinModal();
+            }, 500);
+        }
+        
+        // Check for game over (only if not already won)
+        if (!gameWon && isGameOver()) {
+            gameOver = true;
+            saveGameState();
+            setTimeout(() => {
+                showGameOverModal();
+            }, 500);
+        }
+        
+        return true;
+    }
+    
+    return false;
+}
+
+function startGameOnServer(callback) {
+    fetch(gameConfig.startUrl, {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-CSRF-TOKEN': gameConfig.csrfToken
+        },
+        body: JSON.stringify({
+            game_type: gameConfig.gameType,
+            difficulty: gameConfig.difficulty
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            gameSessionId = data.session_id;
+            gameStartedFromServer = true;
+            if (callback) callback();
+            
+            // Update balance if provided
+            if (data.new_balance !== undefined) {
+                // balance updated
+            }
+        } else {
+            alert(data.message || 'Failed to start game. ' + (data.error || ''));
+        }
+    })
+    .catch(error => {
+        alert('Error starting game. Please try again.');
+    });
+}
+
+function moveLeft() {
+    let moved = false;
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        const row = grid[r].filter(val => val !== 0);
+        const newRow = [];
+        
+        for (let i = 0; i < row.length; i++) {
+            if (i < row.length - 1 && row[i] === row[i + 1]) {
+                newRow.push(row[i] * 2);
+                score += row[i] * 2;
+                i++;
+                moved = true;
+            } else {
+                newRow.push(row[i]);
+            }
+        }
+        
+        while (newRow.length < gameConfig.gridSize) {
+            newRow.push(0);
+        }
+        
+        if (JSON.stringify(grid[r]) !== JSON.stringify(newRow)) {
+            moved = true;
+        }
+        grid[r] = newRow;
+    }
+    return moved;
+}
+
+function moveRight() {
+    let moved = false;
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        const row = grid[r].filter(val => val !== 0);
+        const newRow = [];
+        
+        for (let i = row.length - 1; i >= 0; i--) {
+            if (i > 0 && row[i] === row[i - 1]) {
+                newRow.unshift(row[i] * 2);
+                score += row[i] * 2;
+                i--;
+                moved = true;
+            } else {
+                newRow.unshift(row[i]);
+            }
+        }
+        
+        while (newRow.length < gameConfig.gridSize) {
+            newRow.unshift(0);
+        }
+        
+        if (JSON.stringify(grid[r]) !== JSON.stringify(newRow)) {
+            moved = true;
+        }
+        grid[r] = newRow;
+    }
+    return moved;
+}
+
+function moveUp() {
+    let moved = false;
+    for (let c = 0; c < gameConfig.gridSize; c++) {
+        const column = [];
+        for (let r = 0; r < gameConfig.gridSize; r++) {
+            if (grid[r][c] !== 0) column.push(grid[r][c]);
+        }
+        
+        const newColumn = [];
+        for (let i = 0; i < column.length; i++) {
+            if (i < column.length - 1 && column[i] === column[i + 1]) {
+                newColumn.push(column[i] * 2);
+                score += column[i] * 2;
+                i++;
+                moved = true;
+            } else {
+                newColumn.push(column[i]);
+            }
+        }
+        
+        while (newColumn.length < gameConfig.gridSize) {
+            newColumn.push(0);
+        }
+        
+        for (let r = 0; r < gameConfig.gridSize; r++) {
+            if (grid[r][c] !== newColumn[r]) {
+                moved = true;
+            }
+            grid[r][c] = newColumn[r];
+        }
+    }
+    return moved;
+}
+
+function moveDown() {
+    let moved = false;
+    for (let c = 0; c < gameConfig.gridSize; c++) {
+        const column = [];
+        for (let r = 0; r < gameConfig.gridSize; r++) {
+            if (grid[r][c] !== 0) column.push(grid[r][c]);
+        }
+        
+        const newColumn = [];
+        for (let i = column.length - 1; i >= 0; i--) {
+            if (i > 0 && column[i] === column[i - 1]) {
+                newColumn.unshift(column[i] * 2);
+                score += column[i] * 2;
+                i--;
+                moved = true;
+            } else {
+                newColumn.unshift(column[i]);
+            }
+        }
+        
+        while (newColumn.length < gameConfig.gridSize) {
+            newColumn.unshift(0);
+        }
+        
+        for (let r = 0; r < gameConfig.gridSize; r++) {
+            if (grid[r][c] !== newColumn[r]) {
+                moved = true;
+            }
+            grid[r][c] = newColumn[r];
+        }
+    }
+    return moved;
+}
+
+function hasReached2048() {
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        for (let c = 0; c < gameConfig.gridSize; c++) {
+            if (grid[r][c] === 2048) {
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
+function isGameOver() {
+    // Check if there are empty cells
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        for (let c = 0; c < gameConfig.gridSize; c++) {
+            if (grid[r][c] === 0) {
+                return false;
+            }
+        }
+    }
+    
+    // Check if any moves are possible
+    for (let r = 0; r < gameConfig.gridSize; r++) {
+        for (let c = 0; c < gameConfig.gridSize; c++) {
+            const current = grid[r][c];
+            if ((r < gameConfig.gridSize - 1 && grid[r + 1][c] === current) ||
+                (c < gameConfig.gridSize - 1 && grid[r][c + 1] === current)) {
+                return false;
+            }
+        }
+    }
+    
+    return true;
+}
+
+function showWinModal() {
+    // Show win modal when 2048 is reached
+    const title = 'Congratulations!';
+    const message = 'You reached 2048!';
+    const icon = 'fa-trophy';
+    const coinsEarned = gameConfig.coinsReward;
+    
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-message').textContent = message;
+    document.getElementById('modal-icon').className = `fas ${icon} fa-3x text-warning`;
+    document.getElementById('final-score').textContent = score.toLocaleString();
+    document.getElementById('final-moves').textContent = moves;
+    document.getElementById('coins-earned').textContent = coinsEarned;
+    document.getElementById('coins-display').style.display = 'block';
+    
+    // Submit game result and award coins
+    submitGameResult(coinsEarned);
+    
+    // Show modal
+    showModal();
+}
+
+function showWinModal() {
+    // Show win modal when 2048 is reached
+    const title = 'Congratulations!';
+    const message = 'You reached 2048!';
+    const icon = 'fa-trophy';
+    const coinsEarned = gameConfig.coinsReward;
+    
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-message').textContent = message;
+    document.getElementById('modal-icon').className = `fas ${icon} fa-3x text-warning`;
+    document.getElementById('final-score').textContent = score.toLocaleString();
+    document.getElementById('final-moves').textContent = moves;
+    document.getElementById('coins-earned').textContent = coinsEarned;
+    document.getElementById('coins-display').style.display = 'block';
+    
+    // Submit game result and award coins
+    submitGameResult(coinsEarned);
+    
+    // Show modal
+    showModal();
+}
+
+function showGameOverModal() {
+    // Show game over modal when no moves left
+    const title = 'Game Over';
+    const message = 'No more moves available. Try again!';
+    const icon = 'fa-times-circle';
+    
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-message').textContent = message;
+    document.getElementById('modal-icon').className = `fas ${icon} fa-3x text-warning`;
+    document.getElementById('final-score').textContent = score.toLocaleString();
+    document.getElementById('final-moves').textContent = moves;
+    document.getElementById('coins-display').style.display = 'none';
+    
+    // Show modal
+    showModal();
+}
+
+function showModal() {
+    
+    const modalElement = document.getElementById('gameCompleteModal');
+    if (!modalElement) return;
+    
+    const existingBackdrop = document.querySelector('.modal-backdrop');
+    if (existingBackdrop) {
+        existingBackdrop.remove();
+    }
+    
+    const modal = new bootstrap.Modal(modalElement, {
+        backdrop: false,
+        keyboard: true,
+        focus: true
+    });
+    
+    modalElement.addEventListener('shown.bs.modal', function() {
+        const backdrop = document.querySelector('.modal-backdrop');
+        if (backdrop) {
+            backdrop.remove();
+        }
+        document.body.classList.remove('modal-open');
+        document.body.style.overflow = '';
+        document.body.style.paddingRight = '';
+    });
+    
+    modal.show();
+}
+
+function submitGameResult(coins) {
+    if (coins === 0) return;
+    
+    // Clear saved game state on completion
+    localStorage.removeItem('2048_' + gameConfig.difficulty);
+    
+    // Update best score
+    if (score > bestScore) {
+        bestScore = score;
+        localStorage.setItem('2048_best_' + gameConfig.difficulty, bestScore.toString());
+        updateStats();
+    }
+    
+    fetch(gameConfig.completeUrl, {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-CSRF-TOKEN': gameConfig.csrfToken
+        },
+        body: JSON.stringify({
+            game_type: '2048',
+            difficulty: gameConfig.difficulty,
+            score: score,
+            moves: moves,
+            time_seconds: 0,
+            game_data: {
+                grid_size: gameConfig.gridSize,
+                reached_2048: gameWon
+            }
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success && document.getElementById('availableBalance')) {
+            document.getElementById('availableBalance').textContent = 
+                parseInt(data.new_balance).toLocaleString();
+        }
+    })
+    .catch(error => {
+        console.error('Error submitting game result:', error);
+    });
+}
+
+function closeGameModal() {
+    const modalElement = document.getElementById('gameCompleteModal');
+    if (modalElement) {
+        const modal = bootstrap.Modal.getInstance(modalElement);
+        if (modal) {
+            modal.hide();
+        }
+        setTimeout(() => {
+            const backdrop = document.querySelector('.modal-backdrop');
+            if (backdrop) {
+                backdrop.remove();
+            }
+            document.body.classList.remove('modal-open');
+            document.body.style.overflow = '';
+            document.body.style.paddingRight = '';
+        }, 300);
+    }
+}
+
+function resetGame() {
+    // Clear saved game state
+    localStorage.removeItem('2048_' + gameConfig.difficulty);
+    initGame();
+}
+
+// Keyboard controls
+document.addEventListener('keydown', function(e) {
+    if (gameOver) return;
+    
+    if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+        e.preventDefault();
+        move('up');
+    } else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+        e.preventDefault();
+        move('down');
+    } else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+        e.preventDefault();
+        move('left');
+    } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+        e.preventDefault();
+        move('right');
+    }
+});
+
+// Touch/swipe controls
+let touchStartX = 0;
+let touchStartY = 0;
+let touchEndX = 0;
+let touchEndY = 0;
+
+const board = document.getElementById('game-board');
+if (board) {
+    board.addEventListener('touchstart', function(e) {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+    
+    board.addEventListener('touchend', function(e) {
+        touchEndX = e.changedTouches[0].clientX;
+        touchEndY = e.changedTouches[0].clientY;
+        handleSwipe();
+    }, { passive: true });
+}
+
+function handleSwipe() {
+    const deltaX = touchEndX - touchStartX;
+    const deltaY = touchEndY - touchStartY;
+    const minSwipeDistance = 30;
+    
+    if (Math.abs(deltaX) > Math.abs(deltaY)) {
+        // Horizontal swipe
+        if (Math.abs(deltaX) > minSwipeDistance) {
+            if (deltaX > 0) {
+                move('right');
+            } else {
+                move('left');
+            }
+        }
+    } else {
+        // Vertical swipe
+        if (Math.abs(deltaY) > minSwipeDistance) {
+            if (deltaY > 0) {
+                move('down');
+            } else {
+                move('up');
+            }
+        }
+    }
+}
+
+// Initialize game on page load
+document.addEventListener('DOMContentLoaded', function() {
+    if (window.showGameRewardAd) {
+    }
+    initGame();
+    var playAgainBtn = document.getElementById('playAgainBtn');
+    if (playAgainBtn) {
+        playAgainBtn.onclick = function(e) {
+            e.preventDefault();
+            if (window.showGameRewardAd) {
+                window.showGameRewardAd({ button: '#playAgainBtn', source: 'Game play again - 2048', adName: 'game-playagain-2048', onSuccess: function() { resetGame(); closeGameModal(); }, onError: function() { resetGame(); closeGameModal(); } });
+            } else {
+                resetGame();
+                closeGameModal();
+            }
+        };
+    }
+    const resetBtn = document.getElementById('reset-btn');
+    if (resetBtn) {
+        resetBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            resetGame();
+        });
+    }
+});
+</script>
+    
+    
+    <script>
+        (function() {
+            var reveal = function() {
+                if (document.documentElement.classList.contains('app-ready')) return;
+                document.documentElement.classList.add('app-ready');
+            };
+            // Listen for DOMContentLoaded for faster reveal (waits for all blocking CSS/scripts)
+            if (document.readyState === 'interactive' || document.readyState === 'complete') {
+                reveal();
+            } else {
+                document.addEventListener('DOMContentLoaded', reveal);
+                window.addEventListener('load', reveal); // Fallback to window.load
+            }
+            // Fallback for slow connections (reduced from 1800ms for faster LCP)
+            setTimeout(reveal, 1200);
+        })();
+    </script>
+</body>
+</html>

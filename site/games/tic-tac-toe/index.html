@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script src="/js/site-config.js"></script>
+<script src="/js/mock-api.js"></script>
+<script src="/js/ads.js"></script>
+
+    <!-- Google tag (gtag.js) -->  
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="">
+    <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+    <style>
+        /* CRITICAL: Fix FOUC (Flash of Unstyled Content) */
+        html { background: #0a0a1a !important; }
+        html.js:not(.app-ready) body { visibility: hidden !important; }
+        html.no-js body, html.app-ready body { visibility: visible !important; }
+
+        /* Ensure specific components stay hidden until styles load */
+        .js:not(.app-ready) #app, .js:not(.app-ready) .sidebarmenu { display: none !important; }
+    </style>
+        
+    
+    
+    
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link rel="dns-prefetch" href="//fonts.bunny.net">
+    <link rel="dns-prefetch" href="//googleads.g.doubleclick.net">
+    <link rel="dns-prefetch" href="//adservice.google.com">
+    <link rel="dns-prefetch" href="//www.googletagmanager.com">
+    <link rel="dns-prefetch" href="//www.google-analytics.com">
+
+    
+    <link href="https://fonts.bunny.net/css?family=montserrat:400,600,700|roboto:400,500&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css?v=1.9">
+
+    
+    <link rel="stylesheet" href="/css/custom.min.css?v=1.1" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/custom.min.css?v=1.1"></noscript>
+    <link rel="stylesheet" href="/vendor/fontawesome-6.4.0/css/all.min.css">
+
+    
+        <title>quizvoro - Play Quizzes &amp; Win Coins | Free Trivia Quizzes</title>
+<meta name="description" content="Play quizzes on Bollywood, nature, health, and more—win coins! quizvoro offers free trivia quizzes with educational content and live competitions.">
+<meta name="keywords" content="quizvoro, quiz, trivia, bollywood quiz, nature quiz, health quiz, free quizzes, trivia questions, quiz app, knowledge test">
+<meta name="author" content="quizvoro Editorial Team">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://quizvoro.org/games/tic-tac-toe">
+
+
+<meta property="og:title" content="quizvoro - Play Quizzes &amp; Win Coins | Free Trivia Quizzes">
+    <meta property="og:description" content="Play quizzes on Bollywood, nature, health, and more—win coins! quizvoro offers free trivia quizzes with educational content and live competitions.">
+    <meta property="og:url" content="https://quizvoro.org/games/tic-tac-toe">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="quizvoro">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:image" content="/landingpage/img/seo.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/webp">
+
+
+<meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@quizvoro">
+    <meta name="twitter:title" content="quizvoro - Play Quizzes &amp; Win Coins | Free Trivia Quizzes">
+    <meta name="twitter:description" content="Play quizzes on Bollywood, nature, health, and more—win coins! quizvoro offers free trivia quizzes with educational content and live competitions.">
+    <meta name="twitter:image" content="/landingpage/img/seo.webp">
+
+
+<meta name="keywords" content="quizvoro, quiz, trivia, bollywood quiz, nature quiz, health quiz, free quizzes, trivia questions, quiz app, knowledge test">
+    <meta name="author" content="quizvoro Editorial Team">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="language" content="English">
+    <meta name="geo.region" content="IN">
+    <meta name="geo.country" content="India">
+    <meta name="geo.placename" content="India">
+    <meta name="distribution" content="global">
+    <meta name="rating" content="general">
+
+
+<link rel="dns-prefetch" href="//fonts.bunny.net">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+
+
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-XSS-Protection" content="1; mode=block">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+
+
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#8b5cf6">
+<meta name="msapplication-TileColor" content="#8b5cf6">
+<meta name="apple-mobile-web-app-title" content="quizvoro">
+<meta name="application-name" content="quizvoro">
+
+
+<meta name="revisit-after" content="7 days">
+<meta name="expires" content="never">
+<meta name="coverage" content="Worldwide">
+<meta name="target" content="all">
+<meta name="audience" content="all">
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+
+        <link rel="canonical" href="https://quizvoro.org/games/tic-tac-toe">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" width="96" height="96" />
+<link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg" width="96" height="96" />
+<link rel="shortcut icon" href="/img/favicon/favicon.ico" width="32" height="32" />
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" width="180" height="180" />
+
+    <style>
+    @font-face{font-family:'Alletha';src:url('/fonts/Alletha-Regular.woff2') format('woff2'),url('/fonts/Alletha-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:optional;}
+    @media(min-width:768px){.desktop-right-panel{background-image:url('/img/monetization.webp?v=1.0');}}
+    </style>
+
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "quizvoro",
+            "alternateName": "quizvoro Quiz Platform",
+            "url": "https://quizvoro.org",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "/img/image.png",
+                "width": 512,
+                "height": 512
+            },
+            "description": "India's leading quiz and trivia platform offering free educational quizzes, brain games, and live competitions with real coin rewards.",
+            "foundingDate": "2024",
+            "founders": [
+                {
+                    "@type": "Person",
+                    "name": "quizvoro Team"
+                }
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+91-XXXXXXXXXX",
+                "contactType": "customer service",
+                "availableLanguage": [
+                    "English",
+                    "Hindi"
+                ],
+                "contactOption": "TollFree"
+            },
+            "sameAs": [
+                "#",
+                "#",
+                "#",
+                "#"
+            ],
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "IN",
+                "addressRegion": "India"
+            },
+            "knowsAbout": [
+                "Educational Quizzes",
+                "Trivia Games",
+                "Knowledge Testing",
+                "Online Learning",
+                "Brain Training",
+                "Competition Gaming"
+            ]
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "quizvoro",
+            "alternateName": "quizvoro Quiz Platform",
+            "url": "https://quizvoro.org",
+            "description": "Play free trivia quizzes and win coins on quizvoro. Test your knowledge on Bollywood, nature, health, sports, and more.",
+            "publisher": {
+                "@type": "Organization",
+                "name": "quizvoro"
+            },
+            "potentialAction": [
+                {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "https://quizvoro.org/search?q={search_term_string}"
+                    },
+                    "query-input": "required name=search_term_string"
+                }
+            ],
+            "inLanguage": [
+                "en-IN",
+                "hi-IN"
+            ],
+            "copyrightHolder": {
+                "@type": "Organization",
+                "name": "quizvoro"
+            }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://quizvoro.org"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Games tic tac toe",
+                    "item": "/games/tic-tac-toe"
+                }
+            ]
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "quizvoro - Free Quiz Platform",
+            "description": "Play free trivia quizzes and win coins on quizvoro. Test your knowledge on Bollywood, nature, health, sports, and more.",
+            "url": "/games/tic-tac-toe",
+            "isPartOf": {
+                "@type": "WebSite",
+                "@id": "https://quizvoro.org#website"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "@id": "https://quizvoro.org#organization"
+            },
+            "datePublished": "2026-12-25T06:06:02.328232Z",
+            "dateModified": "2026-12-25T06:06:02.328356Z",
+            "inLanguage": "en-IN",
+            "potentialAction": [
+                {
+                    "@type": "ReadAction",
+                    "target": [
+                        "/games/tic-tac-toe"
+                    ]
+                }
+            ],
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "@id": "/games/tic-tac-toe#breadcrumb"
+            }
+        }
+    ]
+}</script>
+    <link rel="preload" href="/css/tic-tac-toe.min.css" as="style">
+<link rel="stylesheet" href="/css/tic-tac-toe.min.css">
+<style>
+/* Difficulty Selector Card - Matching memory-match style */
+.difficulty-selector-card {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%) !important;
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 16px rgba(139, 92, 246, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.difficulty-label {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Difficulty button fixes */
+.difficulty-btn {
+    font-weight: 700 !important;
+    padding: 0.65rem 1rem !important;
+    border-radius: 0 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 44px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.difficulty-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-btn.active {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transform: scale(1.02);
+}
+
+.difficulty-btn span {
+    display: block;
+    font-weight: 700;
+    color: inherit !important;
+    font-size: 0.9rem;
+}
+
+.difficulty-btn:first-child {
+    border-top-left-radius: 20px !important;
+    border-bottom-left-radius: 20px !important;
+    border-right: none !important;
+}
+
+.difficulty-btn:last-child {
+    border-top-right-radius: 20px !important;
+    border-bottom-right-radius: 20px !important;
+    border-left: none !important;
+}
+
+.difficulty-btn:not(:first-child):not(:last-child) {
+    border-left: none !important;
+    border-right: none !important;
+}
+</style>
+</head>
+<body class="fouc-fix">
+    
+    
+
+    
+    
+    <div class="app-wrapper-container" id="app">
+        <div class="sidebarmenu">
+            <div class="sidebar-header">
+                <button type="button" class="sidebar-close" id="closeSidebar" aria-label="Close sidebar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+                <div class="sidebar-header-content">
+                    <div class="sidebar-avatar">
+                        <img src="/img/avtar.avif" alt="Avatar" class="sidebar-avatar-img" width="48" height="48" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user\'></i>';">
+                    </div>
+                    <div class="sidebar-header-info">
+                        <h5 class="sidebar-user-name"> Guest User </h5>
+                                                <div class="sidebar-coin-balance">
+                            <img src="/img/coin-stack.png" 
+     alt="Coins" 
+     class="coin-stack-icon me-1"
+     width="24" height="24"
+     style="width: 0.85rem; height: 0.85rem; display: inline-block; vertical-align: middle; object-fit: contain;"
+     loading="lazy"
+     onerror="this.style.display='none'; this.nextElementSibling && (this.nextElementSibling.style.display='inline');">
+<i class="fas fa-coins text-warning me-1" style="font-size: 0.85rem; display: none;" aria-hidden="true"></i>
+
+                            <span class="sidebar-coin-amount">0</span>
+                        </div>
+                                                    <a href="/signup" class="sidebar-join-text">Join quizvoro</a>
+                                            </div>
+                </div>
+            </div>
+
+            <div class="sidebar-nav">
+                <a class="sidebar-nav-item " href="/home">
+                    <i class="fas fa-home"></i><span>Home</span>
+                </a>
+                <a class="sidebar-nav-item active" href="/games">
+                    <i class="fas fa-gamepad"></i><span>Games</span>
+                </a>
+                <a class="sidebar-nav-item " href="/blog">
+                    <i class="fas fa-blog"></i><span>Blog</span>
+                </a>
+                <a class="sidebar-nav-item " href="/about-us">
+                    <i class="fas fa-info-circle"></i><span>About Us</span>
+                </a>
+                <a class="sidebar-nav-item " href="/faq">
+                    <i class="fas fa-question-circle"></i><span>FAQ</span>
+                </a>
+                <a class="sidebar-nav-item " href="/quiz-rules">
+                    <i class="fas fa-clipboard-list"></i><span>Quiz Rules</span>
+                </a>
+                <a class="sidebar-nav-item " href="/contact">
+                    <i class="fas fa-envelope"></i><span>Contact us</span>
+                </a>
+                <a class="sidebar-nav-item " href="/partner">
+                    <i class="fas fa-handshake"></i><span>Partner us</span>
+                </a>
+                <a class="sidebar-nav-item " href="/privacy-policy">
+                    <i class="fas fa-shield-alt"></i><span>Privacy Policy</span>
+                </a>
+                <a class="sidebar-nav-item " href="/terms-conditions">
+                    <i class="fas fa-file-contract"></i><span>Terms of Use</span>
+                </a>
+                <a class="sidebar-nav-item " href="/cookie-policy">
+                    <i class="fas fa-cookie-bite"></i><span>Cookie Policy</span>
+                </a>
+                            </div>
+        </div>
+
+                        <header>
+            <div class="container">
+                <div class="row align-items-center">
+                                        
+                    <div class="quizhead">
+                        <a href="/games"><i class="fas fa-arrow-left"></i></a> Games
+                    </div>
+                                    </div>
+            </div>
+        </header>
+        
+        <section class="dashboard-page">
+            <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Tic Tac Toe","description":"Play Tic Tac Toe online on quizvoro. Challenge AI opponents, test your strategy, and earn coins with every game!","url":"/games/tic-tac-toe","gamePlatform":"Web Browser","applicationCategory":"GameApplication","genre":"Puzzle","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"quizvoro","url":"https://quizvoro.org"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","ratingCount":"100"}}
+</script>
+<div class="tic-tac-toe-wrapper">
+    <div class="container">
+        <!-- Game Header Section -->
+        <div class="game-header-section">
+            <div class="game-header-content">
+                <div class="game-title-wrapper">
+                    <div class="game-icon-wrapper">
+                        <i class="fas fa-times game-main-icon"></i>
+                    </div>
+                    <h1 class="game-title">Tic Tac Toe</h1>
+                </div>
+                <div class="game-meta-info">
+                    <span class="difficulty-badge difficulty-easy">
+                        <i class="fas fa-signal me-1"></i>Easy
+                    </span>
+                    <span class="coin-reward-badge">
+                        <img src="/img/coin-stack.png" 
+     alt="Coins" 
+     class="coin-stack-icon "
+     width="24" height="24"
+     style="width: 1.1rem; height: 1.1rem; display: inline-block; vertical-align: middle; object-fit: contain;"
+     loading="lazy"
+     onerror="this.style.display='none'; this.nextElementSibling && (this.nextElementSibling.style.display='inline');">
+<i class="fas fa-coins text-warning me-1" style="font-size: 1.1rem; display: none;" aria-hidden="true"></i>
+
+ 
+                        <span class="coin-amount">10</span>
+                        <span class="coin-label">coins</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Stats Section -->
+        <div class="game-stats-section">
+            <div class="stats-container">
+                <div class="stat-card stat-card-player">
+                    <div class="stat-icon-wrapper">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-label">You</div>
+                        <div class="stat-value" id="player-wins">0</div>
+                    </div>
+                </div>
+                <div class="stat-card stat-card-draws">
+                    <div class="stat-icon-wrapper">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-label">Draws</div>
+                        <div class="stat-value" id="draws">0</div>
+                    </div>
+                </div>
+                <div class="stat-card stat-card-ai">
+                    <div class="stat-icon-wrapper">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-label">AI</div>
+                        <div class="stat-value" id="ai-wins">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Status Section -->
+        <div class="game-status-section">
+            <div id="game-status" class="game-status-badge">
+                <i class="fas fa-play-circle me-2"></i>
+                <span class="status-text">Your turn! Click a cell to place X</span>
+            </div>
+        </div>
+
+        <!-- Game Board Section -->
+        <div class="game-board-section">
+            <div class="board-container">
+                <div id="game-board" class="tic-tac-toe-board">
+                    <!-- Cells will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Controls Section -->
+        <div class="game-controls-section">
+            <button id="reset-btn" class="btn-reset-game" title="Start a new game">
+                <i class="fas fa-redo-alt"></i>
+                <span>New Game</span>
+            </button>
+        </div>
+
+        <!-- Difficulty Selector -->
+        <div class="row mb-3">
+            <div class="col-12">
+                <div class="quiz-card text-center difficulty-selector-card">
+                    <div class="mb-3">
+                        <small class="difficulty-label">Change Difficulty:</small>
+                    </div>
+                    <div class="btn-group w-100" role="group" style="display: flex; gap: 0;">
+                        <a href="/games/tic-tac-toe?difficulty=easy" 
+                           class="btn btn-sm difficulty-btn active"
+                           style="flex: 1; background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important; color: white !important; border: 1px solid rgba(255, 255, 255, 0.3) !important;">
+                            <span style="color: inherit !important;">Easy</span>
+                        </a>
+                        <a href="/games/tic-tac-toe?difficulty=medium" 
+                           class="btn btn-sm difficulty-btn "
+                           style="flex: 1; background: rgba(255, 255, 255, 0.1) !important; color: rgba(255, 255, 255, 0.7) !important; border: 1px solid rgba(255, 255, 255, 0.2) !important;">
+                            <span style="color: inherit !important;">Medium</span>
+                        </a>
+                        <a href="/games/tic-tac-toe?difficulty=hard" 
+                           class="btn btn-sm difficulty-btn "
+                           style="flex: 1; background: rgba(255, 255, 255, 0.1) !important; color: rgba(255, 255, 255, 0.7) !important; border: 1px solid rgba(255, 255, 255, 0.2) !important;">
+                            <span style="color: inherit !important;">Hard</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Game Complete Modal (Win) -->
+<div class="modal fade tic-tac-toe-modal" id="gameCompleteModal" tabindex="-1" data-bs-backdrop="false" data-bs-keyboard="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content game-modal-content">
+            <div class="modal-header game-modal-header">
+                <button type="button" class="btn-close-modal" onclick="closeGameModal()" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body game-modal-body">
+                <div class="modal-icon-wrapper">
+                    <i class="fas fa-trophy" id="modal-icon"></i>
+                </div>
+                <h3 class="modal-title" id="modal-title">Congratulations!</h3>
+                <p class="modal-message" id="modal-message">You won the game!</p>
+                <div class="modal-coins-display" id="coins-display" style="display: none;">
+                    <div class="coins-earned-badge">
+                        <img src="/img/coin-stack.png" 
+     alt="Coins" 
+     class="coin-stack-icon "
+     width="24" height="24"
+     style="width: 1.5rem; height: 1.5rem; display: inline-block; vertical-align: middle; object-fit: contain;"
+     loading="lazy"
+     onerror="this.style.display='none'; this.nextElementSibling && (this.nextElementSibling.style.display='inline');">
+<i class="fas fa-coins text-warning me-1" style="font-size: 1.5rem; display: none;" aria-hidden="true"></i>
+
+ 
+                        <span class="coins-amount" id="coins-earned">0</span>
+                        <span class="coins-text">Coins Earned!</span>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-modal btn-modal-primary" id="playAgainBtn" title="Reset the game and start fresh">
+                        <i class="fas fa-redo-alt me-2"></i>Play Again
+                    </button>
+                    <a href="/games" class="btn-modal btn-modal-secondary" title="Return to games list" id="backToGamesBtn">
+                        <i class="fas fa-home me-2"></i>Back to Games
+                    </a>
+                </div>
+                <p class="text-center mt-3 mb-0" style="font-size: 0.85rem; opacity: 0.7; color: rgba(255, 255, 255, 0.8);">
+                    <i class="fas fa-info-circle me-1"></i>This will reset the board and start a new game
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Game Over Modal (Lose/Draw) -->
+<div class="modal fade tic-tac-toe-modal" id="gameOverModal" tabindex="-1" data-bs-backdrop="false" data-bs-keyboard="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content game-modal-content game-over-modal">
+            <div class="modal-header game-modal-header">
+                <button type="button" class="btn-close-modal" onclick="closeGameOverModal()" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body game-modal-body">
+                <div class="modal-icon-wrapper">
+                    <i class="fas fa-robot" id="game-over-icon"></i>
+                </div>
+                <h3 class="modal-title" id="game-over-title">Game Over</h3>
+                <p class="modal-message" id="game-over-message">Better luck next time!</p>
+                <div class="modal-actions">
+                    <button type="button" class="btn-modal btn-modal-primary" id="restartGameBtn" title="Reset the game and start fresh">
+                        <i class="fas fa-redo-alt me-2"></i>Reset Game
+                    </button>
+                    <a href="/games" class="btn-modal btn-modal-secondary" title="Return to games list">
+                        <i class="fas fa-home me-2"></i>Back to Games
+                    </a>
+                </div>
+                <p class="text-center mt-3 mb-0" style="font-size: 0.85rem; opacity: 0.7; color: rgba(255, 255, 255, 0.8);">
+                    <i class="fas fa-info-circle me-1"></i>This will reset the board and start a new game
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+        <div class="bfg-ad" style="width:100%;margin:12px auto;text-align:center">
+<!-- bfg_content -->
+<div data-gam-unit="bfg_content" style="display:block;min-height:50px"></div>
+<div style="letter-spacing:3px;color:rgba(100,116,139,.6);font:400 9px Arial,sans-serif">ADVERTISEMENT</div>
+</div>
+</section>
+    </div>
+
+    <div class="desktop-right-panel" aria-hidden="true">
+        <p class="desktop-right-panel-tagline"></p>
+    </div>
+
+    <!-- Scripts: bootstrap first, perf-core for lazy ads -->
+    <script src="/js/bootstrap.bundle.min.js" defer></script>
+
+    
+        
+    
+    
+    
+    
+
+    
+    <script>
+        // Sidebar toggle
+        const openSidebarBtn = document.getElementById('openSidebar');
+        const headerMenuIcon = document.querySelector('.header-menu-icon');
+
+        (openSidebarBtn || headerMenuIcon)?.addEventListener('click', function() {
+            document.querySelector('.sidebarmenu').classList.add('open');
+            document.querySelector('.app-wrapper-container').classList.add('container-shadow');
+        });
+
+        document.getElementById('closeSidebar')?.addEventListener('click', function() {
+            document.querySelector('.sidebarmenu').classList.remove('open');
+            document.querySelector('.app-wrapper-container').classList.remove('container-shadow');
+        });
+
+        document.body.addEventListener('click', function(e) {
+            const sidebar = document.querySelector('.sidebarmenu');
+            const menuIcon = document.querySelector('.header-menu-icon');
+            if (!sidebar.contains(e.target) && !menuIcon?.contains(e.target)) {
+                sidebar.classList.remove('open');
+                document.querySelector('.app-wrapper-container').classList.remove('container-shadow');
+            }
+        });
+
+        // Ad Overlay Constraint
+        function isAdAnchorNode(div) {
+            if (!div || div.tagName !== 'DIV') return false;
+
+            const id = (div.id || '').toLowerCase();
+            const className = typeof div.className === 'string' ? div.className.toLowerCase() : '';
+            const hasAnchorStatus = div.hasAttribute('data-anchor-status') || div.hasAttribute('data-google-query-id');
+            const hasGoogleIframe = !!div.querySelector('iframe[id*="google"], iframe[src*="googlesyndication"], iframe[src*="doubleclick"]');
+
+            return (
+                hasAnchorStatus ||
+                hasGoogleIframe ||
+                id.includes('google_ads_iframe') ||
+                id.includes('_anchor') ||
+                id.includes('googlesyndication') ||
+                className.includes('google')
+            );
+        }
+
+        function constrainAdOverlays() {
+            const bodyDivs = Array.from(document.body.children).filter(el => el.tagName === 'DIV');
+            let hasActiveOverlay = false;
+            bodyDivs.forEach(div => {
+                if (isAdAnchorNode(div)) return;
+
+                const style = window.getComputedStyle(div);
+                if (style.display === 'none' || style.visibility === 'hidden') return;
+                const rect = div.getBoundingClientRect();
+                if (rect.width < 10 || rect.height < 10) return;
+                const zIndex = parseInt(style.zIndex) || 0;
+                const hasAdKeywords = (div.id && (div.id.includes('google') || div.id.includes('ads'))) ||
+                                      (typeof div.className === 'string' && (div.className.includes('google') || div.className.includes('ads')));
+                if ((style.position === 'fixed' || style.position === 'absolute') && (zIndex > 1000 || hasAdKeywords)) {
+                    if (div.classList.contains('app-wrapper-container') || div.classList.contains('sidebarmenu')) return;
+                    hasActiveOverlay = true;
+                    div.style.setProperty('max-width', '428px', 'important');
+                    div.style.setProperty('left', '50%', 'important');
+                    div.style.setProperty('transform', 'translateX(-50%)', 'important');
+                }
+            });
+            if (hasActiveOverlay) document.body.classList.add('ad-overlay-active');
+            else document.body.classList.remove('ad-overlay-active');
+        }
+
+        const overlayObserver = new MutationObserver(constrainAdOverlays);
+        overlayObserver.observe(document.body, { childList: true });
+        window.addEventListener('load', constrainAdOverlays);
+    </script>
+
+    <script>
+        window.REWARD_AD_CONFIG = {
+            intentUrl: "\/reward-ads\/intents",
+            awardUrl: "\/award-coins"        };
+    </script>
+    <script src="/js/reward-ad-handler.min.js?v=3.0" defer></script>
+    <script>
+        (function() {
+            function initRewardAdHandler() {
+                if (typeof rewardAdHandler === 'undefined') { setTimeout(initRewardAdHandler, 50); return; }
+                const earnBtn = document.getElementById('earnFreeCoinsBtn');
+                if (!earnBtn) return;
+                earnBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+
+                    const btn = this;
+                    const originalHtml = btn.innerHTML;
+
+                    rewardAdHandler({
+                        button: btn,
+                        adName: 'earn-free-coins-home',
+                        source: 'Earn Free Coins - Home Page Ad Reward',
+                        onComplete: () => {
+                            btn.innerHTML = originalHtml;
+                            btn.disabled = false;
+                        },
+                        onError: () => {
+                            btn.innerHTML = originalHtml;
+                            btn.disabled = false;
+                        }
+                    });
+                });
+            }
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initRewardAdHandler);
+            else initRewardAdHandler();
+        })();
+    </script>
+
+    <script>
+        // Image Lazy Loading & Prefetching
+        (function() {
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
+                            observer.unobserve(img);
+                        }
+                    });
+                });
+                document.querySelectorAll('img[data-src]').forEach(img => imageObserver.observe(img));
+            }
+
+            var prefetched = {};
+            document.body.addEventListener('mouseover', function(e) {
+                var a = e.target && e.target.closest('a[href^="/"]');
+                if (!a || !a.href || prefetched[a.href]) return;
+                prefetched[a.href] = true;
+                var link = document.createElement('link');
+                link.rel = 'prefetch';
+                link.href = a.href;
+                document.head.appendChild(link);
+            }, true);
+        })();
+    </script>
+
+    
+
+    
+    
+    <script>window.GAME_REWARD_ADS_ENABLED = true;</script>
+<script src="/js/h5-games-ads.min.js?v=3.0" defer></script>
+<!-- Game Interstitial Ads (fallback when reward ad not used) -->
+<script src="/js/game-interstitial-ads.min.js" defer></script>
+<!-- Tic Tac Toe Game Logic -->
+<script src="/js/tic-tac-toe.min.js?v=3.0" defer></script>
+
+<script>
+// Initialize game when DOM and scripts are ready. Show reward ad on start, then init.
+(function() {
+    function doInit() {
+        if (typeof window.TicTacToeGame === 'undefined') {
+            setTimeout(doInit, 50);
+            return;
+        }
+        var gameConfig = { difficulty: 'easy', coinsReward: 10, startUrl: '/games/start', completeUrl: '/games/complete', csrfToken: '' };
+        window.TicTacToeGame.init(gameConfig);
+    }
+    function onReady() {
+        if (window.showGameRewardAd) {
+            doInit();
+        } else {
+            doInit();
+        }
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', onReady);
+    } else {
+        onReady();
+    }
+})();
+
+// Global function for modal close button
+function closeGameModal() {
+    if (typeof window.TicTacToeGame !== 'undefined') {
+        window.TicTacToeGame.closeModal();
+    }
+}
+
+// Global function for game over modal close button
+function closeGameOverModal() {
+    if (typeof window.TicTacToeGame !== 'undefined') {
+        window.TicTacToeGame.closeGameOverModal();
+    }
+}
+
+// Global function for reset button (fallback)
+function resetGame() {
+    if (typeof window.TicTacToeGame !== 'undefined') {
+        window.TicTacToeGame.reset();
+    }
+}
+</script>
+    
+    
+    <script>
+        (function() {
+            var reveal = function() {
+                if (document.documentElement.classList.contains('app-ready')) return;
+                document.documentElement.classList.add('app-ready');
+            };
+            // Listen for DOMContentLoaded for faster reveal (waits for all blocking CSS/scripts)
+            if (document.readyState === 'interactive' || document.readyState === 'complete') {
+                reveal();
+            } else {
+                document.addEventListener('DOMContentLoaded', reveal);
+                window.addEventListener('load', reveal); // Fallback to window.load
+            }
+            // Fallback for slow connections (reduced from 1800ms for faster LCP)
+            setTimeout(reveal, 1200);
+        })();
+    </script>
+</body>
+</html>
